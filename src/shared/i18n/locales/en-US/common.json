@@ -1,7 +1,7 @@
 {
 	"app": {
 		"name": "Renewly",
-		"tagline": "Control your subscription renewals without the hassle."
+		"tagline": "Control your subscriptions without the hassle."
 	},
 	"actions": {
 		"add": "Add",
@@ -13,7 +13,7 @@
 		"logout": "Log out"
 	},
 	"navigation": {
-		"dashboard": "Dashboard",
+		"home": "Home",
 		"subscriptions": "Subscriptions",
 		"settings": "Settings"
 	},

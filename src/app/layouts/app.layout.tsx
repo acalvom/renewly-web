@@ -1,5 +1,5 @@
 import { Link, Outlet } from '@tanstack/react-router';
-import { Home, RefreshCcw, Settings } from 'lucide-react';
+import { Home, LibraryBig, RefreshCcw, Settings } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
 import { cn } from '@/shared/lib/utils';
@@ -7,13 +7,13 @@ import { cn } from '@/shared/lib/utils';
 const navigationItems = [
 	{
 		to: '/',
-		labelKey: 'navigation.dashboard',
+		labelKey: 'navigation.home',
 		icon: Home,
 	},
 	{
-		to: '/renewals',
+		to: '/subscriptions',
 		labelKey: 'navigation.subscriptions',
-		icon: RefreshCcw,
+		icon: LibraryBig,
 	},
 	{
 		to: '/settings',

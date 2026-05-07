@@ -13,7 +13,7 @@
 		"logout": "Cerrar sesión"
 	},
 	"navigation": {
-		"dashboard": "Panel de control",
+		"home": "Inicio",
 		"subscriptions": "Suscripciones",
 		"settings": "Ajustes"
 	},

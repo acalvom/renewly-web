@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 
-export const RenewalsPage = () => {
-	const { t } = useTranslation('renewals');
+export const SubscriptionsPage = () => {
+	const { t } = useTranslation('subscriptions');
 
 	return (
 		<div className="space-y-4">

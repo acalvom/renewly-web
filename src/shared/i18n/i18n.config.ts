@@ -8,8 +8,8 @@ export const LANGUAGE_STORAGE_KEY = 'renewly-language';
 export type Language = 'en-US' | 'es-ES';
 export const LANGUAGES = ['en-US', 'es-ES'] as const;
 
-export type Namespace = 'common' | 'dashboard' | 'renewals' | 'settings' | 'zod';
-export const NAMESPACES = ['common', 'dashboard', 'renewals', 'settings', 'zod'] as const;
+export type Namespace = 'common' | 'dashboard' | 'subscriptions' | 'settings' | 'zod';
+export const NAMESPACES = ['common', 'dashboard', 'subscriptions', 'settings', 'zod'] as const;
 
 const getInitialLanguage = (): Language => {
 	const storedLanguage = localStorage.getItem(LANGUAGE_STORAGE_KEY) as Language | null;

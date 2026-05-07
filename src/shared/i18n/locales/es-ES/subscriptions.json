@@ -1,6 +1,6 @@
 {
-	"title": "Renovaciones",
-	"searchPlaceholder": "Buscar renovaciones",
+	"title": "Suscripciones",
+	"searchPlaceholder": "Buscar suscripciones",
 	"filters": {
 		"all": "Todas",
 		"monthly": "Mensual",
@@ -11,7 +11,7 @@
 		"name": "Nombre",
 		"category": "Categoría",
 		"amount": "Importe",
-		"billingPeriod": "Ciclo de renovación",
+		"billingPeriod": "Ciclo de facturación",
 		"nextRenewalDate": "Próxima renovación",
 		"status": "Estado",
 		"notes": "Notas"
