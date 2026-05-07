@@ -1,5 +1,5 @@
 import { Link, Outlet } from '@tanstack/react-router';
-import { Home, LibraryBig, RefreshCcw, Settings } from 'lucide-react';
+import { Home, LibraryBig, Settings } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
 import { cn } from '@/shared/ui/utils';
@@ -25,6 +25,7 @@ const navigationItems = [
 export const AppLayout = () => {
 	const { t } = useTranslation('common');
 
+	// TODO: Split into smaller components
 	return (
 		<div className="min-h-screen bg-background text-foreground">
 			<div className="mx-auto flex min-h-screen w-full max-w-md flex-col border-x bg-background">
