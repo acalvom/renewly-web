@@ -5,6 +5,7 @@
 	},
 	"actions": {
 		"add": "Añadir",
+		"back": "Volver",
 		"cancel": "Cancelar",
 		"delete": "Eliminar",
 		"edit": "Editar",

@@ -1,6 +1,11 @@
 {
 	"title": "Subscriptions",
 	"searchPlaceholder": "Search subscriptions",
+	"detail": {
+		"payment": "Payment",
+		"annualEstimate": "Annual estimate",
+		"nextPayment": "Next payment"
+	},
 	"filters": {
 		"all": "All",
 		"monthly": "Monthly",
@@ -12,7 +17,7 @@
 		"category": "Category",
 		"amount": "Amount",
 		"billingPeriod": "Billing period",
-		"nextRenewalDate": "Next renewal date",
+		"nextPaymentDate": "Next payment date",
 		"status": "Status",
 		"notes": "Notes"
 	}

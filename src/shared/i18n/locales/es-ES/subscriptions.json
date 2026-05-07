@@ -1,6 +1,11 @@
 {
 	"title": "Suscripciones",
 	"searchPlaceholder": "Buscar suscripciones",
+	"detail": {
+		"payment": "Pago",
+		"annualEstimate": "Estimación anual",
+		"nextPayment": "Próximo pago"
+	},
 	"filters": {
 		"all": "Todas",
 		"monthly": "Mensual",
@@ -11,8 +16,8 @@
 		"name": "Nombre",
 		"category": "Categoría",
 		"amount": "Importe",
-		"billingPeriod": "Ciclo de facturación",
-		"nextRenewalDate": "Próxima renovación",
+		"billingPeriod": "Ciclo de pago",
+		"nextPaymentDate": "Fecha del próximo pago",
 		"status": "Estado",
 		"notes": "Notas"
 	}
