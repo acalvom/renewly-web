@@ -1,0 +1,7 @@
+{
+	"errors": {
+		"required": "This field is required.",
+		"invalidAmount": "Enter a valid amount.",
+		"invalidDate": "Enter a valid date."
+	}
+}

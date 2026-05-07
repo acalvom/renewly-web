@@ -1,0 +1,19 @@
+{
+	"title": "Renewals",
+	"searchPlaceholder": "Search renewals",
+	"filters": {
+		"all": "All",
+		"monthly": "Monthly",
+		"semiannual": "Semiannual",
+		"yearly": "Yearly"
+	},
+	"form": {
+		"name": "Name",
+		"category": "Category",
+		"amount": "Amount",
+		"billingPeriod": "Billing period",
+		"nextRenewalDate": "Next renewal date",
+		"status": "Status",
+		"notes": "Notes"
+	}
+}

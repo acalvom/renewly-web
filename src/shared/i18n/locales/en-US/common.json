@@ -1,0 +1,31 @@
+{
+	"app": {
+		"name": "Renewly",
+		"tagline": "Control your subscription renewals without the hassle."
+	},
+	"actions": {
+		"add": "Add",
+		"cancel": "Cancel",
+		"delete": "Delete",
+		"edit": "Edit",
+		"save": "Save",
+		"search": "Search",
+		"logout": "Log out"
+	},
+	"navigation": {
+		"dashboard": "Dashboard",
+		"subscriptions": "Subscriptions",
+		"settings": "Settings"
+	},
+	"theme": {
+		"label": "Theme",
+		"light": "Light",
+		"dark": "Dark",
+		"system": "System"
+	},
+	"language": {
+		"label": "Language",
+		"english": "English",
+		"spanish": "Spanish"
+	}
+}
