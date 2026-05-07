@@ -2,7 +2,7 @@ import { Link, Outlet } from '@tanstack/react-router';
 import { Home, LibraryBig, RefreshCcw, Settings } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
-import { cn } from '@/shared/lib/utils';
+import { cn } from '@/shared/ui/utils';
 
 const navigationItems = [
 	{
