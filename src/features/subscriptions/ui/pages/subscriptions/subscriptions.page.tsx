@@ -1,8 +1,8 @@
 import { useGetSubscriptions } from '@/features/subscriptions/application/get-subscriptions/use-get-subscriptions';
 import { SubscriptionErrorState } from '@/features/subscriptions/ui/components/subscription-error-state/subscription-error-state.component';
 import { SubscriptionList } from '@/features/subscriptions/ui/components/subscription-list/subscription-list.component';
-import { SubscriptionListSkeleton } from '@/features/subscriptions/ui/components/subscription-list-skeleton/subscription-list-skeleton.component';
-import { SubscriptionPageHeader } from '@/features/subscriptions/ui/components/subscription-page-header/subscription-page-header.component';
+import { SubscriptionListHeader } from '@/features/subscriptions/ui/components/subscription-list/subscription-list-header.component';
+import { SubscriptionListSkeleton } from '@/features/subscriptions/ui/components/subscription-list/subscription-list-skeleton.component';
 
 export const SubscriptionsPage = () => {
 	const { data: subscriptions = [], isLoading, isError, refetch } = useGetSubscriptions();
@@ -10,7 +10,7 @@ export const SubscriptionsPage = () => {
 	if (isLoading) {
 		return (
 			<div className="space-y-5">
-				<SubscriptionPageHeader />
+				<SubscriptionListHeader />
 				<SubscriptionListSkeleton />
 			</div>
 		);
@@ -19,7 +19,7 @@ export const SubscriptionsPage = () => {
 	if (isError) {
 		return (
 			<div className="space-y-5">
-				<SubscriptionPageHeader />
+				<SubscriptionListHeader />
 				<SubscriptionErrorState onRetry={() => void refetch()} />
 			</div>
 		);
@@ -27,7 +27,7 @@ export const SubscriptionsPage = () => {
 
 	return (
 		<div className="space-y-5">
-			<SubscriptionPageHeader />
+			<SubscriptionListHeader />
 			<SubscriptionList subscriptions={subscriptions} />
 		</div>
 	);

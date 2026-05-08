@@ -3,7 +3,7 @@ import { ArrowLeft } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Button } from '@/shared/ui/shadcn/button';
 
-export const SubscriptionDetailPageHeader = () => {
+export const SubscriptionDetailHeader = () => {
 	const { t } = useTranslation();
 
 	return (

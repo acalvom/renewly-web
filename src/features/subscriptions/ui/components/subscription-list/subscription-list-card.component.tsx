@@ -1,16 +1,16 @@
 import { Link } from '@tanstack/react-router';
-import { CalendarDays, ChevronRight } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { getSubscriptionCategoryIcon } from '@/features/subscriptions/ui/lib/subscription-category-icons';
 import type { SubscriptionItem } from '@/features/subscriptions/ui/models/subscription-item.model';
 import { formatMoney } from '@/shared/lib/money';
 import { Card, CardContent } from '@/shared/ui/shadcn/card';
 
-interface SubscriptionCardProps {
+interface SubscriptionListCardProps {
 	subscription: SubscriptionItem;
 }
 
-export const SubscriptionCard = ({ subscription }: SubscriptionCardProps) => {
+export const SubscriptionListCard = ({ subscription }: SubscriptionListCardProps) => {
 	const { t, i18n } = useTranslation('subscriptions');
 	const { id, name, category, billingPeriod, amountCents, currency } = subscription;
 

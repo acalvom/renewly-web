@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 
-export const SubscriptionPageHeader = () => {
+export const SubscriptionListHeader = () => {
 	const { t } = useTranslation('subscriptions');
 
 	return (

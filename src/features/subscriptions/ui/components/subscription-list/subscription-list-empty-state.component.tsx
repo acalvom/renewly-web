@@ -9,7 +9,7 @@ import {
 	EmptyTitle,
 } from '@/shared/ui/shadcn/empty';
 
-export const SubscriptionEmptyState = () => {
+export const SubscriptionListEmptyState = () => {
 	const { t } = useTranslation('subscriptions');
 
 	return (

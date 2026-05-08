@@ -11,7 +11,7 @@ import {
 	EmptyTitle,
 } from '@/shared/ui/shadcn/empty';
 
-export const SubscriptionNotFoundState = () => {
+export const SubscriptionDetailNotFoundState = () => {
 	const { t } = useTranslation('subscriptions');
 
 	return (
