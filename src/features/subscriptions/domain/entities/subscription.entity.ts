@@ -3,15 +3,16 @@ export type SubscriptionStatus = 'active' | 'paused' | 'cancelled';
 export type BillingPeriod = 'monthly' | 'semiannual' | 'yearly';
 
 export type SubscriptionCategory =
-	| 'streaming'
-	| 'music'
+	| 'musicAndPodcasts'
+	| 'videoAndFilms'
+	| 'gaming'
+	| 'foodDelivery'
+	| 'shopping'
 	| 'software'
 	| 'cloud'
-	| 'gaming'
+	| 'newsAndMagazines'
 	| 'education'
-	| 'fitness'
-	| 'utilities'
-	| 'shopping'
+	| 'healthAndFitness'
 	| 'other';
 
 export interface Subscription {
