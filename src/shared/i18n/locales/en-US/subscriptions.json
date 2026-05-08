@@ -47,5 +47,10 @@
 	"emptyState": {
 		"title": "No subscriptions yet",
 		"description": "Add your first subscription to start tracking your renewals."
+	},
+	"errorState": {
+		"title": "Something went wrong",
+		"description": "We couldn't load your subscriptions. Please try again.",
+		"retry": "Try again"
 	}
 }

@@ -1,0 +1,35 @@
+import { AlertTriangle } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
+
+import { Button } from '@/shared/ui/shadcn/button';
+import {
+	Empty,
+	EmptyDescription,
+	EmptyHeader,
+	EmptyMedia,
+	EmptyTitle,
+} from '@/shared/ui/shadcn/empty';
+
+interface SubscriptionErrorStateProps {
+	onRetry: () => void;
+}
+
+export const SubscriptionErrorState = ({ onRetry }: SubscriptionErrorStateProps) => {
+	const { t } = useTranslation('subscriptions');
+
+	return (
+		<Empty className="rounded-3xl border border-solid">
+			<EmptyHeader>
+				<EmptyMedia variant="icon">
+					<AlertTriangle className="size-5" />
+				</EmptyMedia>
+				<EmptyTitle>{t('errorState.title')}</EmptyTitle>
+				<EmptyDescription>{t('errorState.description')}</EmptyDescription>
+			</EmptyHeader>
+
+			<Button type="button" onClick={onRetry}>
+				{t('errorState.retry')}
+			</Button>
+		</Empty>
+	);
+};
