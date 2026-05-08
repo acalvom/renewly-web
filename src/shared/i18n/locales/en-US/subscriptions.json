@@ -20,5 +20,32 @@
 		"nextPaymentDate": "Next payment date",
 		"status": "Status",
 		"notes": "Notes"
+	},
+	"billingPeriods": {
+		"monthly": "Monthly",
+		"semiannual": "Semiannual",
+		"yearly": "Yearly"
+	},
+	"categories": {
+		"musicAndPodcasts": "Music & podcasts",
+		"videoAndFilms": "Video & films",
+		"gaming": "Gaming",
+		"foodDelivery": "Food delivery",
+		"shopping": "Shopping",
+		"software": "Software",
+		"cloud": "Cloud",
+		"newsAndMagazines": "News & magazines",
+		"education": "Education",
+		"healthAndFitness": "Health & fitness",
+		"other": "Other"
+	},
+	"statuses": {
+		"active": "Active",
+		"paused": "Paused",
+		"cancelled": "Cancelled"
+	},
+	"emptyState": {
+		"title": "No subscriptions yet",
+		"description": "Add your first subscription to start tracking your renewals."
 	}
 }

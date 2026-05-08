@@ -20,5 +20,32 @@
 		"nextPaymentDate": "Fecha del próximo pago",
 		"status": "Estado",
 		"notes": "Notas"
+	},
+	"billingPeriods": {
+		"monthly": "Mensual",
+		"semiannual": "Semestral",
+		"yearly": "Anual"
+	},
+	"categories": {
+		"musicAndPodcasts": "Música y podcasts",
+		"videoAndFilms": "Video y películas",
+		"gaming": "Juegos",
+		"foodDelivery": "Comida a domicilio",
+		"shopping": "Compras",
+		"software": "Software",
+		"cloud": "Nube",
+		"newsAndMagazines": "Noticias y revistas",
+		"education": "Educación",
+		"healthAndFitness": "Salud y bienestar",
+		"other": "Otra"
+	},
+	"statuses": {
+		"active": "Activa",
+		"paused": "Pausada",
+		"cancelled": "Cancelada"
+	},
+	"emptyState": {
+		"title": "Aún no tienes suscripciones",
+		"description": "Añade tu primera suscripción para empezar a controlar tus renovaciones."
 	}
 }
