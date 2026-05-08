@@ -39,7 +39,7 @@
 		"healthAndFitness": "Health & fitness",
 		"other": "Other"
 	},
-	"statuses": {
+	"status": {
 		"active": "Active",
 		"paused": "Paused",
 		"cancelled": "Cancelled"
@@ -52,5 +52,9 @@
 		"title": "Something went wrong",
 		"description": "We couldn't load your subscriptions. Please try again.",
 		"retry": "Try again"
+	},
+	"notFoundState": {
+		"title": "Subscription not found",
+		"description": "This subscription does not exist or is no longer available."
 	}
 }

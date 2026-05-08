@@ -39,7 +39,7 @@
 		"healthAndFitness": "Salud y bienestar",
 		"other": "Otra"
 	},
-	"statuses": {
+	"status": {
 		"active": "Activa",
 		"paused": "Pausada",
 		"cancelled": "Cancelada"
@@ -52,5 +52,9 @@
 		"title": "Algo ha salido mal",
 		"description": "No hemos podido cargar tus suscripciones. Inténtalo de nuevo.",
 		"retry": "Reintentar"
+	},
+	"notFoundState": {
+		"title": "Suscripción no encontrada",
+		"description": "Esta suscripción no existe o ya no está disponible."
 	}
 }
