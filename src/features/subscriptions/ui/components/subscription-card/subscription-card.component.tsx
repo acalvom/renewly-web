@@ -18,7 +18,7 @@ export const SubscriptionCard = ({ subscription }: SubscriptionCardProps) => {
 
 	return (
 		<Link to="/subscriptions/$subscriptionId" params={{ subscriptionId: id }} className="block">
-			<Card className="rounded-3xl shadow-none transition-colors hover:bg-muted/50">
+			<Card className="rounded-3xl shadow-none transition-colors hover:bg-muted/50 p-0">
 				<CardContent className="flex items-center gap-4 p-4">
 					<div className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-muted">
 						<CategoryIcon className="size-5" />
