@@ -12,7 +12,7 @@ export const subscriptionMockRepository: SubscriptionRepository = {
 		}
 
 		if (hasMockFlag('mockError')) {
-			throw new Error('Mock subscription detail error');
+			throw new Error('Mock subscription list error');
 		}
 
 		return MOCK_SUBSCRIPTIONS;
@@ -20,6 +20,10 @@ export const subscriptionMockRepository: SubscriptionRepository = {
 
 	async getById(id: string): Promise<Subscription | null> {
 		await delay(300);
+
+		if (hasMockFlag('mockError')) {
+			throw new Error('Mock subscription detail error');
+		}
 
 		return MOCK_SUBSCRIPTIONS.find((subscription) => subscription.id === id) ?? null;
 	},

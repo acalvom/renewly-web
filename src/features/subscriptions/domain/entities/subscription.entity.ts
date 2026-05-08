@@ -34,28 +34,29 @@ export interface Subscription {
 export interface CreateSubscription
 	extends Omit<Subscription, 'id' | 'userId' | 'createdAt' | 'updatedAt'> {}
 
-export const getMonthlyEquivalentCents = (subscription: Subscription): number => {
-	if (subscription.billingPeriod === 'monthly') {
-		return subscription.amountCents;
-	}
+export interface SubscriptionBillingInfo {
+	amountCents: number;
+	billingPeriod: BillingPeriod;
+}
 
-	if (subscription.billingPeriod === 'semiannual') {
-		return subscription.amountCents / 6;
-	}
+export const getMonthlyEquivalentCents = ({
+	amountCents,
+	billingPeriod,
+}: SubscriptionBillingInfo): number => {
+	if (billingPeriod === 'monthly') return amountCents;
+	if (billingPeriod === 'semiannual') return amountCents / 6;
 
-	return subscription.amountCents / 12;
+	return amountCents / 12;
 };
 
-export const getAnnualEstimateCents = (subscription: Subscription): number => {
-	if (subscription.billingPeriod === 'monthly') {
-		return subscription.amountCents * 12;
-	}
+export const getAnnualEstimateCents = ({
+	amountCents,
+	billingPeriod,
+}: SubscriptionBillingInfo): number => {
+	if (billingPeriod === 'monthly') return amountCents * 12;
+	if (billingPeriod === 'semiannual') return amountCents * 2;
 
-	if (subscription.billingPeriod === 'semiannual') {
-		return subscription.amountCents * 2;
-	}
-
-	return subscription.amountCents;
+	return amountCents;
 };
 
 export const isActiveSubscription = (subscription: Subscription): boolean => {
