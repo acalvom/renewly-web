@@ -2,7 +2,7 @@
 	"title": "Subscriptions",
 	"searchPlaceholder": "Search subscriptions",
 	"detail": {
-		"payment": "Payment",
+		"payment": "Payment information",
 		"annualEstimate": "Annual estimate",
 		"nextPayment": "Next payment"
 	},

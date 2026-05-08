@@ -2,7 +2,7 @@
 	"title": "Suscripciones",
 	"searchPlaceholder": "Buscar suscripciones",
 	"detail": {
-		"payment": "Pago",
+		"payment": "Información de pago",
 		"annualEstimate": "Estimación anual",
 		"nextPayment": "Próximo pago"
 	},
