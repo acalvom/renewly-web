@@ -50,6 +50,11 @@
 		"title": "Aún no tienes suscripciones",
 		"description": "Añade tu primera suscripción para empezar a controlar tus renovaciones."
 	},
+	"noResultsState": {
+		"title": "¡Ups! No hay suscripciones",
+		"description": "Prueba a cambiar la búsqueda o los filtros.",
+		"resetFilters": "Restablecer filtros"
+	},
 	"errorState": {
 		"title": "Algo ha salido mal",
 		"description": "No hemos podido cargar tus suscripciones. Inténtalo de nuevo.",

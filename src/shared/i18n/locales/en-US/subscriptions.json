@@ -50,6 +50,11 @@
 		"title": "No subscriptions yet",
 		"description": "Add your first subscription to start tracking your renewals."
 	},
+	"noResultsState": {
+		"title": "Ops! No subscriptions found",
+		"description": "Try changing your search or filters.",
+		"resetFilters": "Reset filters"
+	},
 	"errorState": {
 		"title": "Something went wrong",
 		"description": "We couldn't load your subscriptions. Please try again.",

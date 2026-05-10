@@ -13,3 +13,6 @@ export const SUBSCRIPTION_STATUS_FILTERS = [
 	'paused',
 	'cancelled',
 ] as const satisfies readonly SubscriptionStatusFilter[];
+
+export const areFiltersApplied = (filters: SubscriptionFilters) =>
+	filters.search.trim().length > 0 || filters.status !== 'all';
