@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next';
 
 import { getAnnualEstimateCents } from '@/features/subscriptions/domain/entities/subscription.entity';
 import type { SubscriptionDetail } from '@/features/subscriptions/ui/models/subscription-detail.model';
+import { formatDate } from '@/shared/lib/date';
 import { formatMoney } from '@/shared/lib/money';
 import { Card, CardContent, CardHeader, CardTitle } from '@/shared/ui/shadcn/card';
 
@@ -40,7 +41,7 @@ export const SubscriptionPaymentInfo = ({ subscription }: SubscriptionPaymentInf
 
 				<div className="flex items-center justify-between gap-4">
 					<span className="text-muted-foreground">{t('detail.nextPayment')}</span>
-					<span className="font-medium">{nextPaymentDate}</span>
+					<span className="font-medium">{formatDate(nextPaymentDate, i18n.language)}</span>
 				</div>
 			</CardContent>
 		</Card>
