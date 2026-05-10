@@ -1,16 +1,18 @@
 {
 	"title": "Suscripciones",
-	"searchPlaceholder": "Buscar suscripciones",
 	"detail": {
 		"payment": "Información de pago",
 		"annualEstimate": "Estimación anual",
 		"nextPayment": "Próximo pago"
 	},
 	"filters": {
-		"all": "Todas",
-		"monthly": "Mensual",
-		"semiannual": "Semestral",
-		"yearly": "Anual"
+		"searchPlaceholder": "Buscar suscripciones",
+		"status": {
+			"all": "Todas",
+			"active": "Activa",
+			"paused": "Pausada",
+			"cancelled": "Cancelada"
+		}
 	},
 	"form": {
 		"name": "Nombre",

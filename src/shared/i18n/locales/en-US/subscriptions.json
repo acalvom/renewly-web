@@ -1,16 +1,18 @@
 {
 	"title": "Subscriptions",
-	"searchPlaceholder": "Search subscriptions",
 	"detail": {
 		"payment": "Payment information",
 		"annualEstimate": "Annual estimate",
 		"nextPayment": "Next payment"
 	},
 	"filters": {
-		"all": "All",
-		"monthly": "Monthly",
-		"semiannual": "Semiannual",
-		"yearly": "Yearly"
+		"searchPlaceholder": "Search subscriptions",
+		"status": {
+			"all": "All",
+			"active": "Active",
+			"paused": "Paused",
+			"cancelled": "Cancelled"
+		}
 	},
 	"form": {
 		"name": "Name",
