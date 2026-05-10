@@ -1,7 +1,6 @@
 import { useTranslation } from 'react-i18next';
-
+import { SubscriptionStatusBadge } from '@/features/subscriptions/ui/components/subscription-status-badge/subscription-status-badge.component';
 import type { SubscriptionDetail } from '@/features/subscriptions/ui/models/subscription-detail.model';
-import { Badge } from '@/shared/ui/shadcn/badge';
 
 interface SubscriptionDetailHeroProps {
 	subscription: SubscriptionDetail;
@@ -19,8 +18,7 @@ export const SubscriptionDetailHero = ({ subscription }: SubscriptionDetailHeroP
 					<p className="text-muted-foreground text-sm">{t(`categories.${category}`)}</p>
 					<h1 className="font-semibold text-3xl tracking-tight">{name}</h1>
 				</div>
-
-				<Badge variant={status === 'active' ? 'default' : 'outline'}>{t(`status.${status}`)}</Badge>
+				<SubscriptionStatusBadge status={status} />
 			</div>
 
 			{description && <p className="text-muted-foreground">{description}</p>}
