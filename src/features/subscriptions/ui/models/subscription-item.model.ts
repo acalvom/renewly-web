@@ -10,4 +10,5 @@ export interface SubscriptionItem {
 	amountCents: number;
 	currency: 'EUR';
 	billingPeriod: BillingPeriod;
+	nextPaymentDate: string;
 }
