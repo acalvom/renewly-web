@@ -1,5 +1,6 @@
 {
 	"title": "Suscripciones",
+	"subtitle": "Controla y gestiona tus renovaciones.",
 	"detail": {
 		"payment": "Información de pago",
 		"annualEstimate": "Estimación anual",
@@ -22,6 +23,13 @@
 		"nextPaymentDate": "Fecha del próximo pago",
 		"status": "Estado",
 		"notes": "Notas"
+	},
+	"actions": {
+		"add": {
+			"title": "Añadir suscripción",
+			"description": "Registra un pago recurrente para controlar tus renovaciones.",
+			"placeholder": "Aquí añadiremos el formulario de suscripción."
+		}
 	},
 	"billingPeriods": {
 		"monthly": "Mensual",

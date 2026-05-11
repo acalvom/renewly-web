@@ -1,5 +1,6 @@
 {
 	"title": "Subscriptions",
+	"subtitle": "Track and manage your renewals.",
 	"detail": {
 		"payment": "Payment information",
 		"annualEstimate": "Annual estimate",
@@ -22,6 +23,13 @@
 		"nextPaymentDate": "Next payment date",
 		"status": "Status",
 		"notes": "Notes"
+	},
+	"actions": {
+		"add": {
+			"title": "Add subscription",
+			"description": "Register a recurring payment to keep track of your renewals.",
+			"placeholder": "The subscription form will be added here."
+		}
 	},
 	"billingPeriods": {
 		"monthly": "Monthly",
