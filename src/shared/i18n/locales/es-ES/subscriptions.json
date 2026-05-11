@@ -78,7 +78,11 @@
 		"retry": "Reintentar"
 	},
 	"notFoundState": {
-		"title": "Suscripción no encontrada",
-		"description": "Esta suscripción no existe o ya no está disponible."
+		"title": "¡Ups! No encontramos esa suscripción",
+		"description": "Parece que esta suscripción no existe o ya no está disponible."
+	},
+	"messages": {
+		"created": "Suscripción añadida",
+		"createError": "¡Vaya! No hemos podido añadir tu suscripción."
 	}
 }

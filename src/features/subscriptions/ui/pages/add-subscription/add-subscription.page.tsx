@@ -1,6 +1,7 @@
 import { Link, useNavigate } from '@tanstack/react-router';
 import { ArrowLeft } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
+import { toast } from 'sonner';
 import { useAddSubscription } from '@/features/subscriptions/application/add-subscription/use-add-subscription';
 import { SubscriptionForm } from '@/features/subscriptions/ui/components/subscription-form/subscription-form.component';
 import { toCreateSubscription } from '@/features/subscriptions/ui/mappers/subscription-form.mapper';
@@ -16,7 +17,12 @@ export const AddSubscriptionPage = () => {
 	const onSubmit = async (data: SubscriptionFormModel) => {
 		const createdSubscription = await addSubscription(toCreateSubscription(data));
 
-		if (!createdSubscription) return;
+		if (!createdSubscription) {
+			toast.error(t('messages.createError'));
+			return;
+		}
+
+		toast.success(t('messages.created'));
 
 		await navigate({ to: '/subscriptions' });
 	};

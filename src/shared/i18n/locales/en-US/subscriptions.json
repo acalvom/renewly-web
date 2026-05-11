@@ -77,8 +77,12 @@
 			"retry": "Try again"
 		},
 		"notFoundState": {
-			"title": "Subscription not found",
+			"title": "Ops! We couldn't find that subscription",
 			"description": "This subscription does not exist or is no longer available."
+		},
+		"messages": {
+			"created": "Subscription added",
+			"createError": "Oops! We couldn't add your subscription."
 		}
 	}
 }
