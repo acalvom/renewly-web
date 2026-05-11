@@ -1,5 +1,6 @@
 {
 	"title": "Suscripciones",
+	"subtitle": "Controla y gestiona tus renovaciones.",
 	"detail": {
 		"payment": "Información de pago",
 		"annualEstimate": "Estimación anual",
@@ -16,12 +17,28 @@
 	},
 	"form": {
 		"name": "Nombre",
+		"description": "Descripción",
 		"category": "Categoría",
 		"amount": "Importe",
 		"billingPeriod": "Ciclo de pago",
 		"nextPaymentDate": "Fecha del próximo pago",
 		"status": "Estado",
-		"notes": "Notas"
+		"notes": "Notas",
+		"placeholders": {
+			"name": "Netflix, Spotify, iCloud...",
+			"description": "Descripción breve opcional",
+			"category": "Selecciona una categoría",
+			"amount": "12.99",
+			"billingPeriod": "Selecciona el ciclo de pago",
+			"status": "Selecciona el estado",
+			"notes": "Añade cualquier nota útil"
+		}
+	},
+	"actions": {
+		"add": {
+			"title": "Añadir suscripción",
+			"description": "Registra un pago recurrente para controlar tus renovaciones."
+		}
 	},
 	"billingPeriods": {
 		"monthly": "Mensual",
@@ -61,7 +78,11 @@
 		"retry": "Reintentar"
 	},
 	"notFoundState": {
-		"title": "Suscripción no encontrada",
-		"description": "Esta suscripción no existe o ya no está disponible."
+		"title": "¡Ups! No encontramos esa suscripción",
+		"description": "Parece que esta suscripción no existe o ya no está disponible."
+	},
+	"messages": {
+		"created": "Suscripción añadida",
+		"createError": "¡Vaya! No hemos podido añadir tu suscripción."
 	}
 }

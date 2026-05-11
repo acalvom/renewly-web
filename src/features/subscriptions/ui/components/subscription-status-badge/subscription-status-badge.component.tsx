@@ -1,6 +1,5 @@
 import { useTranslation } from 'react-i18next';
-
-import type { SubscriptionStatus } from '@/features/subscriptions/domain/entities/subscription.entity';
+import type { SubscriptionStatus } from '@/features/subscriptions/domain/entities/subscription-status.model';
 import { Badge } from '@/shared/ui/shadcn/badge';
 import { cn } from '@/shared/ui/utils';
 

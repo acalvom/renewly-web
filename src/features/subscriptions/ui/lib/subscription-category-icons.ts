@@ -12,8 +12,7 @@ import {
 	ShoppingBag,
 	Sparkles,
 } from 'lucide-react';
-
-import type { SubscriptionCategory } from '../../domain/entities/subscription.entity';
+import type { SubscriptionCategory } from '../../domain/entities/subscription-category.model';
 
 const SUBSCRIPTION_CATEGORY_ICONS: Record<SubscriptionCategory, LucideIcon> = {
 	musicAndPodcasts: Music,
