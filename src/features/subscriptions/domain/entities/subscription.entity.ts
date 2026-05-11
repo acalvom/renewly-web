@@ -1,19 +1,12 @@
-export type SubscriptionStatus = 'active' | 'paused' | 'cancelled';
-
-export type BillingPeriod = 'monthly' | 'semiannual' | 'yearly';
-
-export type SubscriptionCategory =
-	| 'musicAndPodcasts'
-	| 'videoAndFilms'
-	| 'gaming'
-	| 'foodDelivery'
-	| 'shopping'
-	| 'software'
-	| 'cloud'
-	| 'newsAndMagazines'
-	| 'education'
-	| 'healthAndFitness'
-	| 'other';
+import {
+	type BillingPeriod,
+	getBillingPeriodMonths,
+} from '@/features/subscriptions/domain/entities/billing-period.model';
+import type { SubscriptionCategory } from '@/features/subscriptions/domain/entities/subscription-category.model';
+import {
+	isActiveStatus,
+	type SubscriptionStatus,
+} from '@/features/subscriptions/domain/entities/subscription-status.model';
 
 export interface Subscription {
 	id: string;
@@ -31,8 +24,7 @@ export interface Subscription {
 	updatedAt: string;
 }
 
-export interface CreateSubscription
-	extends Omit<Subscription, 'id' | 'userId' | 'createdAt' | 'updatedAt'> {}
+export type CreateSubscription = Omit<Subscription, 'id' | 'userId' | 'createdAt' | 'updatedAt'>;
 
 export interface SubscriptionBillingInfo {
 	amountCents: number;
@@ -42,23 +34,14 @@ export interface SubscriptionBillingInfo {
 export const getMonthlyEquivalentCents = ({
 	amountCents,
 	billingPeriod,
-}: SubscriptionBillingInfo): number => {
-	if (billingPeriod === 'monthly') return amountCents;
-	if (billingPeriod === 'semiannual') return amountCents / 6;
-
-	return amountCents / 12;
+}: SubscriptionBillingInfo) => {
+	return amountCents / getBillingPeriodMonths(billingPeriod);
 };
 
-export const getAnnualEstimateCents = ({
-	amountCents,
-	billingPeriod,
-}: SubscriptionBillingInfo): number => {
-	if (billingPeriod === 'monthly') return amountCents * 12;
-	if (billingPeriod === 'semiannual') return amountCents * 2;
-
-	return amountCents;
+export const getAnnualEstimateCents = ({ amountCents, billingPeriod }: SubscriptionBillingInfo) => {
+	return getMonthlyEquivalentCents({ amountCents, billingPeriod }) * 12;
 };
 
-export const isActiveSubscription = (subscription: Subscription): boolean => {
-	return subscription.status === 'active';
+export const isActiveSubscription = (subscription: Pick<Subscription, 'status'>) => {
+	return isActiveStatus(subscription.status);
 };

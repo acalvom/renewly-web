@@ -1,18 +1,18 @@
-import type { SubscriptionStatus } from '../../domain/entities/subscription.entity';
+import {
+	SUBSCRIPTION_STATUSES,
+	type SubscriptionStatus,
+} from '@/features/subscriptions/domain/entities/subscription-status.model';
 
 export type SubscriptionStatusFilter = 'all' | SubscriptionStatus;
 
+export const SUBSCRIPTION_STATUS_FILTERS = [
+	'all',
+	...SUBSCRIPTION_STATUSES,
+] as const satisfies readonly SubscriptionStatusFilter[];
 export interface SubscriptionFilters {
 	search: string;
 	status: SubscriptionStatusFilter;
 }
-
-export const SUBSCRIPTION_STATUS_FILTERS = [
-	'all',
-	'active',
-	'paused',
-	'cancelled',
-] as const satisfies readonly SubscriptionStatusFilter[];
 
 export const areFiltersApplied = (filters: SubscriptionFilters) =>
 	filters.search.trim().length > 0 || filters.status !== 'all';
