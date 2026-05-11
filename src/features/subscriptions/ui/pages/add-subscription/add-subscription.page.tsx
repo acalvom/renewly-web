@@ -1,16 +1,24 @@
-import { Link } from '@tanstack/react-router';
+import { Link, useNavigate } from '@tanstack/react-router';
 import { ArrowLeft } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
+import { useAddSubscription } from '@/features/subscriptions/application/add-subscription/use-add-subscription';
 import { SubscriptionForm } from '@/features/subscriptions/ui/components/subscription-form/subscription-form.component';
+import { toCreateSubscription } from '@/features/subscriptions/ui/mappers/subscription-form.mapper';
 import type { SubscriptionFormModel } from '@/features/subscriptions/ui/models/subscription-form.model';
 import { Button } from '@/shared/ui/shadcn/button';
 import { Card, CardContent } from '@/shared/ui/shadcn/card';
 
 export const AddSubscriptionPage = () => {
 	const { t } = useTranslation('subscriptions');
+	const navigate = useNavigate();
+	const { mutateAsync: addSubscription, isPending } = useAddSubscription();
 
-	const handleSubmit = (values: SubscriptionFormModel) => {
-		console.log(values);
+	const onSubmit = async (data: SubscriptionFormModel) => {
+		const createdSubscription = await addSubscription(toCreateSubscription(data));
+
+		if (!createdSubscription) return;
+
+		await navigate({ to: '/subscriptions' });
 	};
 
 	return (
@@ -29,7 +37,11 @@ export const AddSubscriptionPage = () => {
 
 			<Card className="rounded-3xl shadow-none">
 				<CardContent className="p-5">
-					<SubscriptionForm submitLabel={t('actions.add.title')} onSubmit={handleSubmit} />
+					<SubscriptionForm
+						submitLabel={t('actions.add.title')}
+						isSubmitting={isPending}
+						onSubmit={onSubmit}
+					/>
 				</CardContent>
 			</Card>
 		</div>
