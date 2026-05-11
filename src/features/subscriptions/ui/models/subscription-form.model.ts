@@ -8,7 +8,7 @@ export const SubscriptionFormSchema = z.object({
 	name: z.string().trim().min(1),
 	description: z.string().trim().optional(),
 	category: z.enum(SUBSCRIPTION_CATEGORIES),
-	amount: z.coerce.number().positive(),
+	amount: z.number().positive(),
 	billingPeriod: z.enum(BILLING_PERIODS),
 	nextPaymentDate: z.string().trim().min(1),
 	status: z.enum(SUBSCRIPTION_STATUSES),
