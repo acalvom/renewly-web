@@ -17,18 +17,27 @@
 	},
 	"form": {
 		"name": "Nombre",
+		"description": "Descripción",
 		"category": "Categoría",
 		"amount": "Importe",
 		"billingPeriod": "Ciclo de pago",
 		"nextPaymentDate": "Fecha del próximo pago",
 		"status": "Estado",
-		"notes": "Notas"
+		"notes": "Notas",
+		"placeholders": {
+			"name": "Netflix, Spotify, iCloud...",
+			"description": "Descripción breve opcional",
+			"category": "Selecciona una categoría",
+			"amount": "12.99",
+			"billingPeriod": "Selecciona el ciclo de pago",
+			"status": "Selecciona el estado",
+			"notes": "Añade cualquier nota útil"
+		}
 	},
 	"actions": {
 		"add": {
 			"title": "Añadir suscripción",
-			"description": "Registra un pago recurrente para controlar tus renovaciones.",
-			"placeholder": "Aquí añadiremos el formulario de suscripción."
+			"description": "Registra un pago recurrente para controlar tus renovaciones."
 		}
 	},
 	"billingPeriods": {

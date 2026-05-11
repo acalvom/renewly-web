@@ -17,59 +17,68 @@
 	},
 	"form": {
 		"name": "Name",
+		"description": "Description",
 		"category": "Category",
 		"amount": "Amount",
 		"billingPeriod": "Billing period",
 		"nextPaymentDate": "Next payment date",
 		"status": "Status",
-		"notes": "Notes"
+		"notes": "Notes",
+		"placeholders": {
+			"name": "Netflix, Spotify, iCloud...",
+			"description": "Optional short description",
+			"category": "Select a category",
+			"amount": "12.99",
+			"billingPeriod": "Select billing period",
+			"status": "Select status",
+			"notes": "Add any useful notes"
+		}
 	},
 	"actions": {
 		"add": {
 			"title": "Add subscription",
-			"description": "Register a recurring payment to keep track of your renewals.",
-			"placeholder": "The subscription form will be added here."
+			"description": "Register a recurring payment to keep track of your renewals."
+		},
+		"billingPeriods": {
+			"monthly": "Monthly",
+			"semiannual": "Semiannual",
+			"yearly": "Yearly"
+		},
+		"categories": {
+			"musicAndPodcasts": "Music & podcasts",
+			"videoAndFilms": "Video & films",
+			"gaming": "Gaming",
+			"foodDelivery": "Food delivery",
+			"shopping": "Shopping",
+			"software": "Software",
+			"cloud": "Cloud",
+			"newsAndMagazines": "News & magazines",
+			"education": "Education",
+			"healthAndFitness": "Health & fitness",
+			"other": "Other"
+		},
+		"status": {
+			"active": "Active",
+			"paused": "Paused",
+			"cancelled": "Cancelled"
+		},
+		"emptyState": {
+			"title": "No subscriptions yet",
+			"description": "Add your first subscription to start tracking your renewals."
+		},
+		"noResultsState": {
+			"title": "Ops! No subscriptions found",
+			"description": "Try changing your search or filters.",
+			"resetFilters": "Reset filters"
+		},
+		"errorState": {
+			"title": "Something went wrong",
+			"description": "We couldn't load your subscriptions. Please try again.",
+			"retry": "Try again"
+		},
+		"notFoundState": {
+			"title": "Subscription not found",
+			"description": "This subscription does not exist or is no longer available."
 		}
-	},
-	"billingPeriods": {
-		"monthly": "Monthly",
-		"semiannual": "Semiannual",
-		"yearly": "Yearly"
-	},
-	"categories": {
-		"musicAndPodcasts": "Music & podcasts",
-		"videoAndFilms": "Video & films",
-		"gaming": "Gaming",
-		"foodDelivery": "Food delivery",
-		"shopping": "Shopping",
-		"software": "Software",
-		"cloud": "Cloud",
-		"newsAndMagazines": "News & magazines",
-		"education": "Education",
-		"healthAndFitness": "Health & fitness",
-		"other": "Other"
-	},
-	"status": {
-		"active": "Active",
-		"paused": "Paused",
-		"cancelled": "Cancelled"
-	},
-	"emptyState": {
-		"title": "No subscriptions yet",
-		"description": "Add your first subscription to start tracking your renewals."
-	},
-	"noResultsState": {
-		"title": "Ops! No subscriptions found",
-		"description": "Try changing your search or filters.",
-		"resetFilters": "Reset filters"
-	},
-	"errorState": {
-		"title": "Something went wrong",
-		"description": "We couldn't load your subscriptions. Please try again.",
-		"retry": "Try again"
-	},
-	"notFoundState": {
-		"title": "Subscription not found",
-		"description": "This subscription does not exist or is no longer available."
 	}
 }
