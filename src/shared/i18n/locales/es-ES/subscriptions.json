@@ -1,19 +1,67 @@
 {
 	"title": "Suscripciones",
-	"searchPlaceholder": "Buscar suscripciones",
+	"detail": {
+		"payment": "Información de pago",
+		"annualEstimate": "Estimación anual",
+		"nextPayment": "Próximo pago"
+	},
 	"filters": {
-		"all": "Todas",
-		"monthly": "Mensual",
-		"semiannual": "Semestral",
-		"yearly": "Anual"
+		"searchPlaceholder": "Buscar suscripciones",
+		"status": {
+			"all": "Todas",
+			"active": "Activa",
+			"paused": "Pausada",
+			"cancelled": "Cancelada"
+		}
 	},
 	"form": {
 		"name": "Nombre",
 		"category": "Categoría",
 		"amount": "Importe",
-		"billingPeriod": "Ciclo de facturación",
-		"nextRenewalDate": "Próxima renovación",
+		"billingPeriod": "Ciclo de pago",
+		"nextPaymentDate": "Fecha del próximo pago",
 		"status": "Estado",
 		"notes": "Notas"
+	},
+	"billingPeriods": {
+		"monthly": "Mensual",
+		"semiannual": "Semestral",
+		"yearly": "Anual"
+	},
+	"categories": {
+		"musicAndPodcasts": "Música y podcasts",
+		"videoAndFilms": "Video y películas",
+		"gaming": "Juegos",
+		"foodDelivery": "Comida a domicilio",
+		"shopping": "Compras",
+		"software": "Software",
+		"cloud": "Nube",
+		"newsAndMagazines": "Noticias y revistas",
+		"education": "Educación",
+		"healthAndFitness": "Salud y bienestar",
+		"other": "Otra"
+	},
+	"status": {
+		"active": "Activa",
+		"paused": "Pausada",
+		"cancelled": "Cancelada"
+	},
+	"emptyState": {
+		"title": "Aún no tienes suscripciones",
+		"description": "Añade tu primera suscripción para empezar a controlar tus renovaciones."
+	},
+	"noResultsState": {
+		"title": "¡Ups! No hay suscripciones",
+		"description": "Prueba a cambiar la búsqueda o los filtros.",
+		"resetFilters": "Restablecer filtros"
+	},
+	"errorState": {
+		"title": "Algo ha salido mal",
+		"description": "No hemos podido cargar tus suscripciones. Inténtalo de nuevo.",
+		"retry": "Reintentar"
+	},
+	"notFoundState": {
+		"title": "Suscripción no encontrada",
+		"description": "Esta suscripción no existe o ya no está disponible."
 	}
 }

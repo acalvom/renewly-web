@@ -1,19 +1,67 @@
 {
 	"title": "Subscriptions",
-	"searchPlaceholder": "Search subscriptions",
+	"detail": {
+		"payment": "Payment information",
+		"annualEstimate": "Annual estimate",
+		"nextPayment": "Next payment"
+	},
 	"filters": {
-		"all": "All",
-		"monthly": "Monthly",
-		"semiannual": "Semiannual",
-		"yearly": "Yearly"
+		"searchPlaceholder": "Search subscriptions",
+		"status": {
+			"all": "All",
+			"active": "Active",
+			"paused": "Paused",
+			"cancelled": "Cancelled"
+		}
 	},
 	"form": {
 		"name": "Name",
 		"category": "Category",
 		"amount": "Amount",
 		"billingPeriod": "Billing period",
-		"nextRenewalDate": "Next renewal date",
+		"nextPaymentDate": "Next payment date",
 		"status": "Status",
 		"notes": "Notes"
+	},
+	"billingPeriods": {
+		"monthly": "Monthly",
+		"semiannual": "Semiannual",
+		"yearly": "Yearly"
+	},
+	"categories": {
+		"musicAndPodcasts": "Music & podcasts",
+		"videoAndFilms": "Video & films",
+		"gaming": "Gaming",
+		"foodDelivery": "Food delivery",
+		"shopping": "Shopping",
+		"software": "Software",
+		"cloud": "Cloud",
+		"newsAndMagazines": "News & magazines",
+		"education": "Education",
+		"healthAndFitness": "Health & fitness",
+		"other": "Other"
+	},
+	"status": {
+		"active": "Active",
+		"paused": "Paused",
+		"cancelled": "Cancelled"
+	},
+	"emptyState": {
+		"title": "No subscriptions yet",
+		"description": "Add your first subscription to start tracking your renewals."
+	},
+	"noResultsState": {
+		"title": "Ops! No subscriptions found",
+		"description": "Try changing your search or filters.",
+		"resetFilters": "Reset filters"
+	},
+	"errorState": {
+		"title": "Something went wrong",
+		"description": "We couldn't load your subscriptions. Please try again.",
+		"retry": "Try again"
+	},
+	"notFoundState": {
+		"title": "Subscription not found",
+		"description": "This subscription does not exist or is no longer available."
 	}
 }
